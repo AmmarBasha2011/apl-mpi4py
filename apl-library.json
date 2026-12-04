@@ -1,0 +1,20 @@
+{
+  "name": "mpi4py",
+  "package": "mpi4py",
+  "version": "1.0.0",
+  "title": "مكتبة mpi4py — مكتبة mpi4py للغة APL للغة APL",
+  "description": "مكتبة mpi4py للغة APL. كلمات عربية للغة APL تلف حزمة mpi4py.",
+  "entry": "mpi4py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mpi4py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mpi4py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mpi4py"
+}
